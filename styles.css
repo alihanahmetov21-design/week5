@@ -1,0 +1,72 @@
+.conteiner {
+    display: grid;
+    grid-template-columns: 380px 380px 380px;
+    grid-template-rows: 582px 582px 582px;
+    grid-gap: 20px;
+}
+
+.text {
+    color: #2E363E;
+    text-align: center;
+    font-weight: 500;
+    font-size: 48px;
+    line-height: 60px;
+    margin-bottom: 80px;
+}
+
+.cont {
+    width: 380px;
+    height: 582px;
+    grid-template-columns: 380px 582px;
+    justify-items: auto;
+    background-color: #C2C6D00F;
+}
+
+
+.card {
+    width: 380px;
+    height: 337px;
+}
+
+.header {
+    color: #2E363E;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 143%;
+    margin-top: 50px;
+    margin-left: 44px;
+}
+
+
+.sidebar {
+
+    color: #2E363E;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    margin-top: 12px;
+    margin-left: 44px;
+}
+
+
+.content {
+
+    color: #434B53;
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    margin-top: 24px;
+    margin-left: 44px;
+}
+
+
+.btn {
+    background-color: #FED84C;
+    color: #2E363E;
+    border-radius: 8px;
+    border: none;
+    width: 163px;
+    height: 68px;
+    margin-left: 44px;
+    margin-top: 14px;
+}
